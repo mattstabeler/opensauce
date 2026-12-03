@@ -15,6 +15,7 @@ These are my collected recipes for cooking and brewing.
   - [Sourdough Starter](recipes/Sourdough_Starter)
 
 - [Rustic Batons](recipes/Rustic_Batons)
+- [Little chocolate brioche croissants](recipes/Little_Chocolate_Brioche_Croissants)
 
 ### Brewing
 
